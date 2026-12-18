@@ -1,0 +1,15 @@
+{
+  "name": "God Is Science",
+  "short_name": "God Is Science",
+  "description": "Finding the Sacred in What Is Real. A mobile-first book about cosmology, uncertainty, and care with evidence.",
+  "start_url": "/god-is-science/",
+  "scope": "/god-is-science/",
+  "display": "standalone",
+  "background_color": "#10141c",
+  "theme_color": "#10141c",
+  "lang": "en",
+  "icons": [
+    { "src": "/god-is-science/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/god-is-science/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
